@@ -1,0 +1,33 @@
+from typing import Optional
+
+MAX_CONCURRENT_REQUESTS: int = 5
+
+PROB_PAGE_FAILURE: float = 0.05
+
+AVG_RESPONSE_TIME_SECONDS: float = 4.0
+
+RESPONSE_TIME_STD_DEV: float = 1.5
+
+MIN_RESPONSE_TIME: float = 1.0
+
+MAX_RESPONSE_TIME: float = 20.0
+
+COST_PER_1000_PAGES: float = 0.0
+
+COST_PER_1000_LLM_TOKENS: float = 0.015
+
+MAX_RETRIES: int = 3
+
+RETRY_DELAY_SECONDS: float = 2.0
+
+MIN_QUESTION_LENGTH: int = 10
+
+MIN_ANSWER_LENGTH: int = 20
+
+MIN_CONFIDENCE_SCORE: float = 0.7
+
+BROWSER_HEADLESS: bool = True
+
+BROWSER_TIMEOUT_SECONDS: int = 30
+
+WAIT_FOR_SELECTOR: Optional[str] = None
